@@ -54,6 +54,7 @@ p, li {
 /* || header layout */
 
 header {
+  flex: 0 0 98%;
   margin-bottom: 10px;
   display: flex;
   flex-flow: row wrap;
@@ -139,6 +140,7 @@ aside img {
 }
 
 footer {
+  flex: 0 0 98%;
   margin-top: 10px;
 }
 
